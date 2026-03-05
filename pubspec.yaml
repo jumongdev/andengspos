@@ -1,0 +1,62 @@
+name: andengspos
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  logger: ^2.5.0
+  cupertino_icons: ^1.0.8
+  uuid: ^4.5.2
+  supabase_flutter: ^2.10.3
+  shared_preferences: ^2.5.4
+  logging: ^1.3.0
+  google_fonts: ^8.0.1
+  flutter_barcode_scanner: ^2.0.0
+  window_manager: ^0.5.1
+  intl: ^0.20.2
+  drift: ^2.20.0
+  sqlite3_flutter_libs: ^0.6.0+eol
+  path_provider: ^2.1.3
+  path: ^1.9.0
+  printing: ^5.14.2
+  pdf: ^3.11.3
+  ffi: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  drift_dev: ^2.20.0
+  build_runner: ^2.4.11
+
+
+flutter:
+  uses-material-design: true
+
+  # This registers the files so they are included in the app build
+  assets:
+    - assets/images/
+    - assets/fonts/OpenSans-Regular.ttf
+    - assets/fonts/OpenSans-Bold.ttf
+
+  # This allows you to use 'OpenSans' in your TextStyles
+  fonts:
+    - family: OpenSans
+      fonts:
+        - asset: assets/fonts/OpenSans-Regular.ttf
+        - asset: assets/fonts/OpenSans-Bold.ttf
+          weight: 700
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/jumong_logo.png"
+  min_sdk_android: 21 # android min sdk min:16, default 21
+
